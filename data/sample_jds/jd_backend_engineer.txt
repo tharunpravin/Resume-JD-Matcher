@@ -1,0 +1,55 @@
+Senior Backend Engineer — Job Description
+
+Company: Streamline Tech
+Location: Remote (US-based)
+Team: Platform Engineering
+Employment Type: Full-Time
+
+About the Role
+We're looking for a Senior Backend Engineer to help us build the infrastructure powering the next generation of our SaaS platform. You'll work on high-throughput distributed systems, design APIs consumed by millions of users, and ensure reliability and performance at scale.
+
+Responsibilities
+- Design and build scalable, high-performance REST APIs and microservices using Python or Go
+- Architect and optimize database schemas (PostgreSQL, Redis) for high-traffic workloads
+- Build and maintain event-driven systems using Apache Kafka or RabbitMQ
+- Implement robust CI/CD pipelines and infrastructure-as-code using Terraform and AWS
+- Ensure high availability and fault tolerance through load balancing, circuit breakers, and auto-scaling
+- Collaborate with frontend engineers to define and refine API contracts (OpenAPI/Swagger)
+- Write comprehensive unit, integration, and end-to-end tests (pytest, pytest-asyncio)
+- Perform thorough code reviews and contribute to technical documentation
+- Participate in on-call rotation and incident response
+- Mentor junior and mid-level engineers
+
+Requirements
+- 5+ years of backend software engineering experience
+- Expert-level proficiency in Python (FastAPI, Django, or Flask) or Go (Gin, Echo)
+- Deep understanding of SQL databases (PostgreSQL, MySQL) including query optimization and schema design
+- Experience with NoSQL databases (MongoDB, Redis, DynamoDB)
+- Strong experience with AWS services (EC2, RDS, S3, Lambda, SQS, SNS, ECS/EKS)
+- Hands-on experience with Docker and Kubernetes
+- Proficiency with Terraform or CloudFormation for infrastructure as code
+- Experience with message queues and event streaming (Kafka, RabbitMQ, SQS)
+- Strong understanding of RESTful API design principles and HTTP
+- Experience with CI/CD tools (GitHub Actions, Jenkins, GitLab CI)
+- Proficiency with Git and collaborative development workflows
+- Strong communication and collaboration skills
+- Experience with system design and distributed systems concepts
+
+Preferred Qualifications
+- Experience with GraphQL APIs
+- Knowledge of gRPC and Protocol Buffers
+- Experience with service mesh technologies (Istio, Envoy)
+- Contributions to open-source projects
+- Experience with Elasticsearch or OpenSearch
+- Familiarity with observability tooling (Prometheus, Grafana, Datadog)
+
+Skills
+Python, Go, FastAPI, Django, Flask, REST, RESTful API, GraphQL, gRPC, PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, Elasticsearch, AWS, EC2, RDS, S3, Lambda, ECS, EKS, Docker, Kubernetes, Terraform, CloudFormation, Kafka, RabbitMQ, SQS, GitHub Actions, Jenkins, CI/CD, pytest, unit testing, integration testing, Git, GitHub, Linux, System Design, Microservices, Distributed Systems, High Availability, Load Balancing, Mentorship, Communication, Collaboration, Technical Writing, Agile, Scrum
+
+What We Offer
+- $160K–$220K salary depending on experience
+- 100% remote-first culture
+- Unlimited PTO
+- Full health, dental, and vision coverage
+- Home office setup stipend
+- Annual team retreat

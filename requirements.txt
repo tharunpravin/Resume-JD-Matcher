@@ -1,0 +1,19 @@
+# Resume-JD Matcher — Dependencies
+# Install with: pip install -r requirements.txt
+# Then download spaCy model: python -m spacy download en_core_web_sm
+
+streamlit==1.36.0
+spacy==3.7.5
+sentence-transformers==3.0.1
+scikit-learn==1.5.1
+pdfplumber==0.11.2
+python-docx==1.1.2
+plotly==5.22.0
+fpdf2==2.7.9
+pandas==2.2.2
+numpy==1.26.4
+pytest==8.2.2
+# CPU-only torch (avoids dragging in CUDA on deploy):
+# pip install torch==2.3.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.3.1
+transformers==4.42.4

@@ -1,0 +1,56 @@
+Machine Learning Engineer — Job Description
+
+Company: NovaSystems AI
+Location: San Francisco, CA (Hybrid — 2 days/week in office)
+Team: Applied ML Research & Platform
+Employment Type: Full-Time
+
+About the Role
+We are looking for a talented Machine Learning Engineer to join our Applied ML team. You will design, develop, and deploy machine learning models and data pipelines that power our core products. You will work closely with data scientists, data engineers, and product managers to bring ML solutions from research to production.
+
+Responsibilities
+- Design, build, and maintain scalable machine learning pipelines for training, evaluation, and inference
+- Develop and deploy NLP and computer vision models using PyTorch and TensorFlow
+- Implement feature engineering pipelines and manage feature stores
+- Build and optimize data preprocessing and ETL pipelines using Apache Spark and Apache Airflow
+- Collaborate with data scientists to productionize research models
+- Monitor model performance in production and implement automated retraining workflows
+- Conduct A/B testing and statistical analysis to measure model impact
+- Write clean, well-tested, and well-documented code
+- Participate in code reviews and contribute to ML platform improvements
+- Mentor junior team members on ML best practices
+
+Requirements
+- Bachelor's or Master's degree in Computer Science, Statistics, Mathematics, or a related quantitative field
+- 3+ years of experience in machine learning, data science, or related roles
+- Strong proficiency in Python (NumPy, Pandas, scikit-learn, PyTorch or TensorFlow)
+- Experience with NLP techniques and models (BERT, Transformers, Hugging Face, spaCy)
+- Hands-on experience with distributed computing (Apache Spark, Dask)
+- Experience building and orchestrating data pipelines (Apache Airflow, Prefect, or similar)
+- Proficiency in SQL and experience with columnar data warehouses (BigQuery, Redshift, Snowflake)
+- Experience with cloud platforms — AWS or Google Cloud (GCP)
+- Familiarity with MLflow, Weights & Biases, or similar experiment tracking tools
+- Experience with Docker and Kubernetes for model deployment
+- Strong understanding of model evaluation metrics (AUC-ROC, F1, Precision, Recall)
+- Experience with version control (Git, GitHub)
+- Excellent communication and collaboration skills
+
+Preferred Qualifications
+- Experience with large language models (LLMs), fine-tuning, and RLHF
+- Familiarity with vector databases (Pinecone, FAISS, Weaviate, Chroma)
+- Experience with retrieval-augmented generation (RAG) systems
+- Knowledge of streaming data processing (Apache Kafka, Apache Flink)
+- Experience with feature stores (Feast, Tecton, or similar)
+- Published research or open-source contributions in ML
+- Experience with Reinforcement Learning or multi-armed bandit algorithms
+
+Skills
+Python, Machine Learning, Deep Learning, NLP, Natural Language Processing, PyTorch, TensorFlow, scikit-learn, Hugging Face, Transformers, BERT, spaCy, Apache Spark, Apache Airflow, SQL, BigQuery, Snowflake, AWS, Google Cloud, GCP, Docker, Kubernetes, MLflow, Weights & Biases, Git, Feature Engineering, A/B Testing, Data Pipeline, ETL, Pandas, NumPy, XGBoost, LightGBM, LLMs, FAISS, Vector Databases, Retrieval-Augmented Generation, Apache Kafka, Communication, Collaboration, Mentorship
+
+What We Offer
+- Competitive salary ($150K–$200K base, depending on experience)
+- Meaningful equity package
+- Comprehensive health, dental, and vision benefits
+- $5,000 annual learning & development budget
+- Flexible PTO policy
+- State-of-the-art GPU compute for ML workloads

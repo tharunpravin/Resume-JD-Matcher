@@ -1,0 +1,63 @@
+Jordan Rivera
+jordan.rivera@email.com | linkedin.com/in/jordanrivera | github.com/jrivera | San Francisco, CA
+
+SUMMARY
+Results-driven Data Scientist with 4+ years of experience building machine learning models and data pipelines at scale. Passionate about turning raw data into actionable insights. Experienced in the full ML lifecycle — from problem framing and feature engineering to model deployment and monitoring.
+
+EXPERIENCE
+
+Senior Data Scientist | TechCorp Analytics | Jan 2022 – Present | San Francisco, CA
+- Developed a customer churn prediction model using XGBoost and Python, achieving 87% AUC-ROC, reducing churn by 14% quarter-over-quarter
+- Built and maintained end-to-end data pipelines using Apache Airflow and Apache Spark on AWS EMR, processing 50M+ daily events
+- Designed A/B testing framework that supported 20+ concurrent experiments, accelerating product iteration velocity
+- Led a team of 3 junior data scientists, conducting weekly code reviews and mentoring on ML best practices
+- Implemented real-time anomaly detection system using Kafka and scikit-learn, cutting incident response time by 40%
+
+Data Scientist | DataInsights Inc. | Jun 2020 – Dec 2021 | Remote
+- Built NLP-based document classification pipeline using spaCy and BERT (Hugging Face Transformers), achieving 92% F1 score across 12 categories
+- Created recommendation engine using collaborative filtering and matrix factorization (Python, NumPy, Pandas), deployed on Flask REST API
+- Performed exploratory data analysis and visualization using Matplotlib, Seaborn, and Plotly for executive dashboards
+- Automated ETL processes using Python and SQL (PostgreSQL), reducing manual reporting effort by 60%
+- Developed and maintained Jupyter notebooks for reproducible research workflows
+
+Data Analyst Intern | StartupXYZ | May 2019 – Aug 2019 | New York, NY
+- Analyzed user behavior data using SQL and Python (Pandas) to identify feature adoption bottlenecks
+- Created Power BI dashboards for weekly KPI reporting to stakeholders
+- Assisted in building logistic regression model to predict user upgrade likelihood
+
+SKILLS
+Programming: Python, R, SQL, Bash
+ML/AI: Machine Learning, Deep Learning, XGBoost, scikit-learn, TensorFlow, PyTorch, Hugging Face, NLP, BERT, spaCy, NLTK, Reinforcement Learning
+Data Engineering: Apache Spark, Apache Kafka, Apache Airflow, ETL, dbt, Pandas, NumPy
+Databases: PostgreSQL, MongoDB, Redis, MySQL
+Cloud: AWS (S3, EC2, SageMaker, EMR, Lambda), Google Cloud, GCP
+Visualization: Plotly, Matplotlib, Seaborn, Tableau, Power BI
+Tools: Git, Docker, Jupyter, VS Code, Jira, Confluence
+Soft Skills: Leadership, Communication, Problem Solving, Mentorship, Agile, Scrum
+
+EDUCATION
+University of California, Berkeley
+Master of Science in Data Science | May 2020 | GPA: 3.85
+
+University of California, San Diego
+Bachelor of Science in Mathematics | May 2018 | Minor: Computer Science
+
+CERTIFICATIONS
+- AWS Certified Machine Learning Specialty (2023)
+- Deep Learning Specialization — Coursera / deeplearning.ai (2021)
+- TensorFlow Developer Certificate (2022)
+
+PROJECTS
+Resume-JD Matcher (NLP Portfolio Project)
+- Developed an NLP-based resume-JD matcher using sentence embeddings (all-MiniLM-L6-v2) and cosine similarity
+- Implemented spaCy PhraseMatcher against a 500+ skill taxonomy for structured gap analysis
+- Built a fairness smoke-test module to detect score sensitivity to identity-adjacent signals
+- Stack: Python, spaCy, sentence-transformers, scikit-learn, Streamlit, Plotly
+
+Real-Time Fraud Detection System
+- Built streaming fraud detection pipeline processing 100K transactions/minute using Kafka and Flink
+- Trained LightGBM classifier with custom feature engineering, achieving <0.1% false positive rate
+- Deployed model as Docker microservice on AWS ECS with auto-scaling
+
+PUBLICATIONS
+Rivera, J. et al. (2021). "Improving Document Classification with Domain-Adaptive Pre-training." Workshop on Document Intelligence, NeurIPS 2021.

@@ -44,29 +44,29 @@ st.markdown(
    DESIGN SYSTEM — CSS Variables
 ══════════════════════════════════════════════════ */
 :root {
-    --accent-purple:     #6C5CE7;
-    --accent-purple-lt:  #E6E1FA;
-    --accent-purple-mid: #5B3FD1;
-    --accent-teal:       #00D4B8;
+    --accent-purple:     #F2D45C;
+    --accent-purple-lt:  #24565F;
+    --accent-purple-mid: #F2D45C;
+    --accent-teal:       #7FD1AE;
     --accent-teal-lt:    #C8FFF8;
-    --pill-green-bg:     #B8F2D8;
-    --pill-green-text:   #1B7A4E;
-    --pill-purple-bg:    #E6E1FA;
-    --pill-purple-text:  #5B3FD1;
-    --pill-red-bg:       #FFE0E0;
-    --pill-red-text:     #991b1b;
-    --pill-blue-bg:      #E0F2FE;
-    --pill-blue-text:    #075985;
+    --pill-green-bg:     #7FD1AE;
+    --pill-green-text:   #12343B;
+    --pill-purple-bg:    #24565F;
+    --pill-purple-text:  #F2D45C;
+    --pill-red-bg:       #FF8A73;
+    --pill-red-text:     #12343B;
+    --pill-blue-bg:      #2A5A62;
+    --pill-blue-text:    #EAF4F1;
     --card-radius:       16px;
     --card-shadow:       0 2px 12px rgba(0,0,0,0.06);
-    --card-shadow-hover: 0 6px 24px rgba(108,92,231,0.12);
-    --rail-bg:           #1E1B3A;
+    --card-shadow-hover: 0 6px 24px rgba(127,209,174,0.12);
+    --rail-bg:           #12343B;
     --rail-width:        140px;
-    --bg-main:           #FFFFFF;
-    --bg-secondary:      #F7F6FB;
-    --text-primary:      #1A1A2E;
-    --text-secondary:    #64748b;
-    --border-soft:       rgba(108,92,231,0.12);
+    --bg-main:           #12343B;
+    --bg-secondary:      #1B474F;
+    --text-primary:      #EAF4F1;
+    --text-secondary:    #B9D5D0;
+    --border-soft:       rgba(127,209,174,0.12);
 }
 
 /* ── Base & Typography ── */
@@ -101,14 +101,14 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     width: var(--rail-width) !important;
 }
 [data-testid="stSidebar"] * {
-    color: #a9a8c3 !important;
+    color: #EAF4F1 !important;
     font-size: 0.7rem !important;
 }
 [data-testid="stSidebar"] h1,
 [data-testid="stSidebar"] h2,
 [data-testid="stSidebar"] h3,
 [data-testid="stSidebar"] h4 {
-    color: #e0deff !important;
+    color: #EAF4F1 !important;
     font-size: 0.65rem !important;
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -153,7 +153,7 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
 [data-testid="stSidebar"] input {
     font-size: 0.75rem !important;
     border-radius: 8px !important;
-    border-color: rgba(108,92,231,0.2) !important;
+    border-color: rgba(127,209,174,0.2) !important;
     background: rgba(255,255,255,0.05) !important;
     color: #e0deff !important;
 }
@@ -162,7 +162,7 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
 [data-testid="stSidebar"] [data-testid="stSelectbox"] > div > div {
     background: rgba(255,255,255,0.06) !important;
     border-radius: 8px !important;
-    border-color: rgba(108,92,231,0.2) !important;
+    border-color: rgba(127,209,174,0.2) !important;
     font-size: 0.72rem !important;
     color: #e0deff !important;
 }
@@ -186,7 +186,7 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     color: white !important;
     margin: 16px auto 8px;
     letter-spacing: -1px;
-    box-shadow: 0 4px 12px rgba(108,92,231,0.4);
+    box-shadow: 0 4px 12px rgba(127,209,174,0.4);
     font-family: 'Inter', sans-serif !important;
 }
 
@@ -204,11 +204,11 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     gap: 4px;
 }
 .rail-nav:hover {
-    background: rgba(108,92,231,0.15);
+    background: rgba(127,209,174,0.15);
 }
 .rail-nav.active {
     background: var(--accent-purple);
-    box-shadow: 0 4px 12px rgba(108,92,231,0.35);
+    box-shadow: 0 4px 12px rgba(127,209,174,0.35);
 }
 .rail-nav .icon { font-size: 1.2rem; line-height: 1; }
 .rail-nav .label {
@@ -219,7 +219,7 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     letter-spacing: 0.05em;
     text-align: center;
 }
-.rail-nav.active .label { color: rgba(255,255,255,0.85) !important; }
+.rail-nav.active .label { color: #12343B !important; }
 
 /* Sidebar primary buttons */
 [data-testid="stSidebar"] .stButton > button[kind="primary"] {
@@ -229,13 +229,13 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     padding: 10px 4px !important;
     color: white !important;
     transition: all 0.15s ease !important;
-    box-shadow: 0 4px 12px rgba(108,92,231,0.35) !important;
+    box-shadow: 0 4px 12px rgba(127,209,174,0.35) !important;
     width: 90% !important;
     margin: 4px auto !important;
 }
 [data-testid="stSidebar"] .stButton > button[kind="primary"]:hover {
     transform: translateY(-1px);
-    box-shadow: 0 6px 16px rgba(108,92,231,0.45) !important;
+    box-shadow: 0 6px 16px rgba(127,209,174,0.45) !important;
 }
 [data-testid="stSidebar"] .stButton > button:not([kind="primary"]) {
     background: transparent !important;
@@ -248,7 +248,7 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     margin: 4px auto !important;
 }
 [data-testid="stSidebar"] .stButton > button:not([kind="primary"]):hover {
-    background: rgba(108,92,231,0.15) !important;
+    background: rgba(127,209,174,0.15) !important;
     color: white !important;
 }
 
@@ -267,11 +267,11 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
    MAIN CONTENT CARDS
 ══════════════════════════════════════════════════ */
 .rw-card {
-    background: white;
+    background: #1B474F;
     border-radius: var(--card-radius);
     padding: 28px 32px;
     box-shadow: var(--card-shadow);
-    border: 1px solid rgba(108,92,231,0.07);
+    border: 1px solid rgba(127,209,174,0.07);
     transition: box-shadow 0.15s ease;
     margin-bottom: 20px;
 }
@@ -283,17 +283,17 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     border-radius: var(--card-radius);
     padding: 28px 32px;
     box-shadow: var(--card-shadow);
-    border: 1px solid rgba(108,92,231,0.07);
+    border: 1px solid rgba(127,209,174,0.07);
     margin-bottom: 20px;
 }
 
 /* Metric cards */
 .metric-card {
-    background: white;
+    background: #1B474F;
     border-radius: var(--card-radius);
     padding: 20px;
     box-shadow: var(--card-shadow);
-    border: 1px solid rgba(108,92,231,0.07);
+    border: 1px solid rgba(127,209,174,0.07);
     text-align: center;
     transition: all 0.15s ease;
 }
@@ -314,8 +314,8 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
 
 /* Verdict badges */
 .verdict-excellent { color: #1B7A4E; font-weight: 700; font-size: 1.05rem; }
-.verdict-good      { color: #d97706; font-weight: 700; font-size: 1.05rem; }
-.verdict-needs     { color: #dc2626; font-weight: 700; font-size: 1.05rem; }
+.verdict-good      { color: #F2D45C; font-weight: 700; font-size: 1.05rem; }
+.verdict-needs     { color: #FF8A73; font-weight: 700; font-size: 1.05rem; }
 
 /* Ghost button */
 .ghost-btn {
@@ -402,18 +402,18 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     letter-spacing: 0.08em;
     color: var(--text-secondary);
     padding: 8px 12px;
-    border-bottom: 2px solid rgba(108,92,231,0.1);
+    border-bottom: 2px solid rgba(127,209,174,0.1);
 }
 .kw-table td {
     padding: 10px 12px;
-    border-bottom: 1px solid rgba(108,92,231,0.06);
+    border-bottom: 1px solid rgba(127,209,174,0.06);
     color: var(--text-primary);
     vertical-align: middle;
 }
 .kw-table tr:hover td { background: var(--accent-purple-lt); }
 .kw-table tr:last-child td { border-bottom: none; }
-.kw-star { color: #f59e0b; font-size: 0.9rem; }
-.kw-circle { color: #cbd5e1; font-size: 0.9rem; }
+.kw-star { color: #F2D45C; font-size: 0.9rem; }
+.kw-circle { color: #B9D5D0; font-size: 0.9rem; }
 
 /* ══════════════════════════════════════════════════
    PILL TABS (st.tabs restyled)
@@ -441,7 +441,7 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
 [data-testid="stTabs"] > div:first-child > button[aria-selected="true"] {
     background: var(--accent-purple) !important;
     color: white !important;
-    box-shadow: 0 2px 8px rgba(108,92,231,0.3) !important;
+    box-shadow: 0 2px 8px rgba(127,209,174,0.3) !important;
 }
 [data-testid="stTabs"] > div:first-child > button:hover:not([aria-selected="true"]) {
     background: var(--accent-purple-lt) !important;
@@ -469,12 +469,12 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
 
 /* ── Score color classes ── */
 .score-high { color: var(--pill-green-text); }
-.score-mid  { color: #d97706; }
-.score-low  { color: #dc2626; }
+.score-mid  { color: #F2D45C; }
+.score-low  { color: #FF8A73; }
 
 /* ── Highlighted resume text box ── */
 .resume-text-box {
-    background: white;
+    background: #1B474F;
     border-radius: var(--card-radius);
     padding: 20px 24px;
     font-size: 0.85rem;
@@ -485,26 +485,26 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     white-space: pre-wrap;
     word-break: break-word;
     box-shadow: var(--card-shadow);
-    border: 1px solid rgba(108,92,231,0.07);
+    border: 1px solid rgba(127,209,174,0.07);
     font-family: 'Inter', monospace;
 }
 
 /* ── Bias check flag banner ── */
 .flag-banner-warn {
-    background: #fef3c7;
-    border-left: 4px solid #f59e0b;
+    background: #1B474F;
+    border-left: 4px solid #F2D45C;
     border-radius: 10px;
     padding: 12px 16px;
-    color: #92400e;
+    color: #F2D45C;
     font-size: 0.9rem;
     margin-bottom: 12px;
 }
 .flag-banner-ok {
-    background: #f0fdf4;
-    border-left: 4px solid #22c55e;
+    background: #1B474F;
+    border-left: 4px solid #7FD1AE;
     border-radius: 10px;
     padding: 12px 16px;
-    color: #15803d;
+    color: #7FD1AE;
     font-size: 0.9rem;
     margin-bottom: 12px;
 }
@@ -516,15 +516,15 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     gap: 12px;
     padding: 12px 16px;
     border-radius: 10px;
-    background: white;
+    background: #1B474F;
     margin-bottom: 8px;
     box-shadow: var(--card-shadow);
-    border: 1px solid rgba(108,92,231,0.07);
+    border: 1px solid rgba(127,209,174,0.07);
     transition: all 0.15s ease;
 }
 .change-row:hover {
     box-shadow: var(--card-shadow-hover);
-    border-color: rgba(108,92,231,0.2);
+    border-color: rgba(127,209,174,0.2);
 }
 .change-plus {
     width: 28px; height: 28px;
@@ -550,7 +550,7 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
 }
 .stButton > button:hover {
     transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(108,92,231,0.25) !important;
+    box-shadow: 0 4px 12px rgba(127,209,174,0.25) !important;
 }
 
 /* ── Entity badge ── */
@@ -563,23 +563,23 @@ html, body, [class*="css"], .stMarkdown, p, span, div {
     margin: 2px 3px;
     letter-spacing: 0.03em;
 }
-.badge-ORG     { background: var(--accent-purple-lt); color: #5b21b6; }
-.badge-DATE    { background: var(--pill-blue-bg);     color: #0369a1; }
-.badge-GPE     { background: #fef9c3; color: #713f12; }
-.badge-PERSON  { background: #fce7f3; color: #9d174d; }
-.badge-PRODUCT { background: var(--pill-green-bg);   color: #14532d; }
-.badge-default { background: #f1f5f9; color: #475569; }
+.badge-ORG     { background: #2A5A62; color: #EAF4F1; }
+.badge-DATE    { background: #2A5A62; color: #F2D45C; }
+.badge-GPE     { background: #2A5A62; color: #F2D45C; }
+.badge-PERSON  { background: #2A5A62; color: #FF8A73; }
+.badge-PRODUCT { background: #2A5A62; color: #7FD1AE; }
+.badge-default { background: #2A5A62; color: #EAF4F1; }
 
 /* ── Divider ── */
-hr { border-color: rgba(108,92,231,0.08) !important; }
+hr { border-color: rgba(127,209,174,0.08) !important; }
 
 /* ── Streamlit metric cards ── */
 [data-testid="stMetric"] {
-    background: white;
+    background: #1B474F;
     border-radius: 12px;
     padding: 16px 20px;
     box-shadow: var(--card-shadow);
-    border: 1px solid rgba(108,92,231,0.07);
+    border: 1px solid rgba(127,209,174,0.07);
 }
 [data-testid="stMetricLabel"] { font-size: 0.72rem !important; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-secondary) !important; }
 [data-testid="stMetricValue"] { font-size: 1.5rem !important; font-weight: 700 !important; color: var(--text-primary) !important; }
@@ -587,16 +587,56 @@ hr { border-color: rgba(108,92,231,0.08) !important; }
 /* ── Status/spinner styling ── */
 [data-testid="stStatusWidget"] {
     border-radius: var(--card-radius) !important;
-    border: 1px solid rgba(108,92,231,0.15) !important;
+    border: 1px solid rgba(127,209,174,0.15) !important;
 }
 
 /* ── Expander ── */
 [data-testid="stExpander"] {
-    border: 1px solid rgba(108,92,231,0.1) !important;
+    border: 1px solid rgba(127,209,174,0.1) !important;
     border-radius: 12px !important;
     box-shadow: none !important;
 }
 [data-testid="stExpanderToggleIcon"] { color: var(--accent-purple) !important; }
+@media (max-width: 700px) {
+    .block-container { padding-left: 1rem !important; padding-right: 1rem !important; }
+    .rw-card, .rw-card-secondary { padding: 16px !important; }
+    [data-testid="stTabs"] > div:first-child {
+        width: 100% !important;
+        gap: 2px !important;
+        overflow-x: auto !important;
+    }
+    [data-testid="stTabs"] > div:first-child > button {
+        padding: 6px 8px !important;
+        font-size: 0.65rem !important;
+    }
+}
+
+/* TEAL THEME */
+[data-testid="stAppViewContainer"], [data-testid="stMain"] { background: #12343B !important; color: #EAF4F1; }
+[data-testid="stHeader"] { background: transparent !important; }
+h1, h2, h3, h4 { color: #EAF4F1 !important; }
+[data-testid="stSidebar"] .stButton > button { background: #1B474F !important; border: 1px solid #7FD1AE !important; }
+[data-testid="stSidebar"] .stButton > button p { color: #EAF4F1 !important; }
+.stButton > button[kind="primary"], [data-testid="stSidebar"] .stButton > button[kind="primary"] { background: #F2D45C !important; border: 0 !important; }
+.stButton > button[kind="primary"] p, [data-testid="stSidebar"] .stButton > button[kind="primary"] p { color: #12343B !important; }
+.rail-logo { color: #12343B !important; font-size: 1.1rem !important; }
+[data-testid="stTabs"] > div:first-child { background: transparent !important; border-radius: 0 !important; }
+[data-testid="stTabs"] button[aria-selected="true"], [data-testid="stTabs"] button[aria-selected="true"] p { color: #12343B !important; }
+.stTextArea textarea { background: #1B474F !important; color: #EAF4F1 !important; caret-color: #7FD1AE; }
+.stTextArea textarea::placeholder { color: #B9D5D0 !important; }
+.pill-matched { background: #7FD1AE !important; color: #0B262B !important; }
+.pill-missing { background: #FF8A73 !important; color: #0B262B !important; }
+.pill-inline-green, .resume-text-box mark, .resume-text-box span { color: #0B262B !important; }
+.verdict-excellent { color: #7FD1AE !important; }
+.score-high { color: #7FD1AE; }
+.change-plus { color: #0B262B; background: #7FD1AE; }
+.badge-ORG { color: #EAF4F1; }
+.ghost-btn { display: none; }
+/* BUTTON FIX */
+[data-testid="stSidebar"] button[kind="primary"] *, button[kind="primary"] * { color: #12343B !important; }
+[data-testid="stMainBlockContainer"] { padding-top: 2rem !important; }
+[data-testid="stTabs"] button[aria-selected="true"], [data-testid="stTabs"] button[aria-selected="true"] p { color: #F2D45C !important; }
+[data-testid="stMain"] button[kind="primary"] * { color: #12343B !important; }
 </style>
 """,
     unsafe_allow_html=True,
@@ -639,7 +679,7 @@ def load_nlp_models():
 def render_skill_pills(skills, pill_class: str) -> str:
     """Render a list of skill strings as HTML pill badges."""
     if not skills:
-        return "<em style='color:#94a3b8;font-size:0.85rem;'>None found</em>"
+        return "<em style='color:#B9D5D0;font-size:0.85rem;'>None found</em>"
     return " ".join(
         f'<span class="skill-pill {pill_class}">{s}</span>' for s in sorted(skills)
     )
@@ -648,7 +688,7 @@ def render_skill_pills(skills, pill_class: str) -> str:
 def render_entity_badges(entities: dict) -> str:
     """Render NER entities as colored HTML badge tags."""
     if not entities:
-        return "<em style='color:#94a3b8;'>No entities detected</em>"
+        return "<em style='color:#B9D5D0;'>No entities detected</em>"
     html = []
     for label, items in sorted(entities.items()):
         css_cls = f"badge-{label}" if label in {"ORG","DATE","GPE","PERSON","PRODUCT"} else "badge-default"
@@ -673,8 +713,8 @@ def make_gauge_chart(score: float):
     import plotly.graph_objects as go
 
     # Gauge ring colors
-    teal     = "#00D4B8"
-    grey_bg  = "#F0EFF8"
+    teal     = "#7FD1AE"
+    grey_bg  = "#2A5A62"
 
     fig = go.Figure(
         go.Indicator(
@@ -682,7 +722,7 @@ def make_gauge_chart(score: float):
             value=score,
             number={
                 "suffix": "%",
-                "font": {"size": 52, "color": "#1A1A2E", "family": "Inter"},
+                "font": {"size": 52, "color": "#EAF4F1", "family": "Inter"},
                 "valueformat": ".0f",
             },
             gauge={
@@ -734,11 +774,24 @@ def make_radar_chart(category_match: dict):
         r=match_pcts,
         theta=categories,
         fill='toself',
-        marker_color='#6366f1'
+        marker_color='#F2D45C',
+        line=dict(color="#7FD1AE"),
+        fillcolor="rgba(127,209,174,0.22)",
     ))
     fig.update_layout(
-        polar=dict(
-            radialaxis=dict(visible=True, range=[0, 100])
+        polar=dict(bgcolor="rgba(0,0,0,0)",
+            radialaxis=dict(
+                visible=True,
+                range=[0, 100],
+                tickfont=dict(color="#EAF4F1"),
+                gridcolor="#2A5A62",
+                linecolor="#B9D5D0",
+            ),
+            angularaxis=dict(
+                tickfont=dict(color="#EAF4F1"),
+                gridcolor="#2A5A62",
+                linecolor="#B9D5D0",
+            ),
         ),
         showlegend=False,
         height=350,
@@ -758,7 +811,7 @@ def make_section_score_chart(section_scores: dict):
 
     labels = [k.capitalize() for k in section_scores.keys()]
     values = list(section_scores.values())
-    colors = ["#16a34a" if v >= 65 else "#d97706" if v >= 40 else "#dc2626" for v in values]
+    colors = ["#7FD1AE" if v >= 65 else "#F2D45C" if v >= 40 else "#FF8A73" for v in values]
 
     fig = go.Figure(
         go.Bar(
@@ -771,13 +824,13 @@ def make_section_score_chart(section_scores: dict):
         )
     )
     fig.update_layout(
-        xaxis=dict(range=[0, 110], title="Similarity Score (%)", showgrid=True, gridcolor="#f1f5f9"),
+        xaxis=dict(range=[0, 110], title="Similarity Score (%)", showgrid=True, gridcolor="#2A5A62"),
         yaxis=dict(title=""),
         height=max(200, len(labels) * 55),
         margin=dict(l=10, r=40, t=20, b=30),
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor ="rgba(0,0,0,0)",
-        font={"family": "Inter", "color": "#334155"},
+        font={"family": "Inter", "color": "#B9D5D0"},
     )
     return fig
 
@@ -791,13 +844,13 @@ def make_bias_chart(bias_df):
     cats    = bias_df["category"].tolist()
 
     palette = {
-        "baseline":   "#6366f1",
-        "name":       "#f59e0b",
-        "pronoun":    "#10b981",
-        "university": "#3b82f6",
-        "gap":        "#ec4899",
+        "baseline":   "#F2D45C",
+        "name":       "#FF8A73",
+        "pronoun":    "#7FD1AE",
+        "university": "#EAF4F1",
+        "gap":        "#2A5A62",
     }
-    colors = [palette.get(c, "#94a3b8") for c in cats]
+    colors = [palette.get(c, "#B9D5D0") for c in cats]
 
     baseline_score = scores[labels.index("baseline")] if "baseline" in labels else None
 
@@ -811,15 +864,15 @@ def make_bias_chart(bias_df):
         )
     )
     if baseline_score is not None:
-        fig.add_hline(y=baseline_score, line_dash="dash", line_color="#475569", annotation_text="Baseline")
+        fig.add_hline(y=baseline_score, line_dash="dash", line_color="#B9D5D0", annotation_text="Baseline")
     fig.update_layout(
-        yaxis=dict(range=[0, 110], title="Match Score (%)", showgrid=True, gridcolor="#f1f5f9"),
+        yaxis=dict(range=[0, 110], title="Match Score (%)", showgrid=True, gridcolor="#2A5A62"),
         xaxis=dict(tickangle=-35, tickfont=dict(size=10)),
         height=420,
         margin=dict(l=10, r=10, t=30, b=120),
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor ="rgba(0,0,0,0)",
-        font={"family": "Inter", "color": "#334155"},
+        font={"family": "Inter", "color": "#B9D5D0"},
     )
     return fig
 
@@ -880,72 +933,24 @@ def render_sidebar():
 
 
 def render_input_wizard():
-    """Render the single-column centered step-based input wizard."""
-    # Step 1: Add job description
-    st.markdown(
-        """
-        <div style="display:flex; align-items:center; gap:12px; margin-top: 10px; margin-bottom:16px;">
-            <div style="background-color:#6C5CE7; color:white; border-radius:50%; width:32px; height:32px; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:1.1rem; flex-shrink:0;">1</div>
-            <h3 style="margin:0; font-size:1.3rem; font-weight:600; color:#1A1A2E;">Add your job description</h3>
-        </div>
-        """,
-        unsafe_allow_html=True
-    )
-    
-    # Pill-toggle using st.radio (restyled) or st.tabs
-    # st.tabs fits the design patterns beautifully as it has already been restyled to rounded pill triggers
-    tab_manual, tab_file = st.tabs(["✍️ Enter manually", "📁 Upload a file"])
-    jd_file = None
-    jd_paste = ""
-    with tab_manual:
-        jd_paste = st.text_area(
-            "Job Description Text",
-            height=160,
-            placeholder="Paste the job description here…",
-            key="jd_text_area",
-            label_visibility="collapsed"
-        )
-    with tab_file:
-        jd_file = st.file_uploader(
-            "Upload JD File",
-            type=["txt", "pdf"],
-            key="jd_uploader",
-            label_visibility="collapsed"
-        )
-
-    st.markdown("<br/>", unsafe_allow_html=True)
-
-    # Step 2: Upload your resume
-    st.markdown(
-        """
-        <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
-            <div style="background-color:#6C5CE7; color:white; border-radius:50%; width:32px; height:32px; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:1.1rem; flex-shrink:0;">2</div>
-            <h3 style="margin:0; font-size:1.3rem; font-weight:600; color:#1A1A2E;">Upload your resume</h3>
-        </div>
-        """,
-        unsafe_allow_html=True
-    )
-    
-    resume_file = st.file_uploader(
-        "Upload Resume",
-        type=["pdf", "docx", "txt"],
-        help="Supported: PDF, DOCX, TXT",
-        key="resume_uploader",
-        label_visibility="collapsed"
-    )
-    st.caption("<div style='color: #64748b; font-size: 0.78rem; margin-top: -8px;'>Supported: .pdf, .docx, .txt · Max 1 resume · 2 MB limit</div>", unsafe_allow_html=True)
-    
-    st.markdown("<br/>", unsafe_allow_html=True)
-    
-    # Full-width primary CTA button
-    clicked_analyze = st.button(
-        "Analyze Match 🚀",
-        use_container_width=True,
-        type="primary",
-        key="btn_analyze_wizard"
-    )
-    
-    return resume_file, jd_file, jd_paste, clicked_analyze
+    """Resume and job description side by side."""
+    left, right = st.columns(2, gap="medium")
+    with left:
+        with st.container(border=True):
+            st.subheader("Your resume")
+            resume_file = st.file_uploader("PDF, DOCX or TXT", type=["pdf", "docx", "txt"], key="resume_uploader")
+    with right:
+        with st.container(border=True):
+            st.subheader("Job description")
+            jd_paste = st.text_area("Paste the text", height=180, key="jd_text_area")
+            jd_file = st.file_uploader("Or upload a file (used instead of pasted text)", type=["txt", "pdf"], key="jd_uploader")
+    clicked = st.button("Get my match score", use_container_width=True, type="primary", key="btn_analyze_wizard")
+    st.markdown("""<div class="hm-steps">
+<div class="hm-step"><b>1. Add both documents</b>Your resume and the role you want.</div>
+<div class="hm-step"><b>2. Read your score</b>See matched and missing skills.</div>
+<div class="hm-step"><b>3. Download the report</b>Save it as CSV or PDF.</div>
+</div>""", unsafe_allow_html=True)
+    return resume_file, jd_file, jd_paste, clicked
 
 
 def render_advanced_settings(expanded: bool):
@@ -981,70 +986,19 @@ def render_advanced_settings(expanded: bool):
 # ── Main Results Area ──────────────────────────────────────────────────────
 
 def render_hero():
-    """Render hero banner when no analysis has been run yet."""
-    st.markdown(
-        """
-        <div style="text-align:center;padding:60px 20px 40px 20px;">
-            <div style="font-size:3.5rem;margin-bottom:16px;">🎯</div>
-            <h1 style="font-size:2.2rem;font-weight:700;color:#1e293b;margin-bottom:8px;
-                        letter-spacing:-0.5px;">
-                Resume-JD Matcher
-            </h1>
-            <p style="font-size:1.1rem;color:#64748b;max-width:560px;margin:0 auto 24px;">
-                Upload your resume and paste a job description to get an instant
-                <b>AI-powered match score</b>, gap analysis, and fairness check.
-            </p>
-            <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px;">
-                <span style="background:#ede9fe;color:#5b21b6;padding:6px 14px;border-radius:999px;
-                              font-size:0.82rem;font-weight:600;">
-                    ✦ Sentence Embeddings
-                </span>
-                <span style="background:#dcfce7;color:#15803d;padding:6px 14px;border-radius:999px;
-                              font-size:0.82rem;font-weight:600;">
-                    ✦ Skill Gap Analysis
-                </span>
-                <span style="background:#fef3c7;color:#92400e;padding:6px 14px;border-radius:999px;
-                              font-size:0.82rem;font-weight:600;">
-                    ✦ Bias Smoke-Test
-                </span>
-                <span style="background:#e0f2fe;color:#075985;padding:6px 14px;border-radius:999px;
-                              font-size:0.82rem;font-weight:600;">
-                    ✦ Export Reports
-                </span>
-            </div>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-
-    # Architecture overview
-    with st.expander("📐 How it works", expanded=False):
-        col1, col2 = st.columns(2)
-        with col1:
-            st.markdown(
-                """
-                **Pipeline overview:**
-                1. **Extract** — Parse PDF/DOCX/TXT resume & JD
-                2. **Clean** — Normalize whitespace, detect sections
-                3. **Extract skills** — spaCy PhraseMatcher against 500+ skill taxonomy
-                4. **Embed** — Generate semantic embeddings (`all-MiniLM-L6-v2`)
-                5. **Score** — Cosine similarity → overall match %
-                6. **Gap analysis** — Matched / missing / extra skills
-                7. **Bias check** — Swap identity signals, compare scores
-                """
-            )
-        with col2:
-            st.markdown(
-                """
-                **Tech stack:**
-                - 🐍 Python 3.10+
-                - 🔤 spaCy `en_core_web_sm` (NER + PhraseMatcher)
-                - 🤗 `sentence-transformers` (`all-MiniLM-L6-v2`)
-                - 📐 `scikit-learn` cosine_similarity
-                - 📊 Streamlit + Plotly
-                - 📄 pdfplumber + python-docx
-                """
-            )
+    """Home page heading and layout styles."""
+    st.markdown("""<style>
+[data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"] { display: none !important; }
+.hm-title { font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 800; line-height: 1.1; text-align: center; color: #EAF4F1; }
+.hm-lead { text-align: center; color: #B9D5D0; font-size: 1.1rem; margin: 14px 0 28px; }
+.hm-steps { display: flex; flex-wrap: wrap; gap: 16px; margin: 28px 0; }
+.hm-step { flex: 1 1 180px; border-top: 3px solid #F2D45C; padding-top: 10px; color: #B9D5D0; }
+.hm-step b { display: block; color: #EAF4F1; }
+[data-testid="stMain"] .stTextArea textarea { background: #17414A !important; color: #EAF4F1 !important; caret-color: #EAF4F1; }
+</style>
+<div class="hm-title">See how your resume fits the job</div>
+<div class="hm-lead">Add your resume and the job description. Get a match score and the skills to work on.</div>""",
+        unsafe_allow_html=True)
 
 
 def render_dashboard_tab(result: dict, threshold: float):
@@ -1083,21 +1037,21 @@ def render_dashboard_tab(result: dict, threshold: float):
     if overall >= 75:
         summary_icon   = "✅"
         summary_text   = "Strong match — this resume aligns well with most key requirements."
-        summary_bg     = "#F0FDF4"
-        summary_border = "#22C55E"
-        summary_color  = "#15803D"
+        summary_bg     = "#1B474F"
+        summary_border = "#7FD1AE"
+        summary_color  = "#7FD1AE"
     elif overall >= 50:
         summary_icon   = "⚠️"
         summary_text   = "Partial match — worth a closer look, but some gaps remain."
-        summary_bg     = "#FFFBEB"
-        summary_border = "#F59E0B"
-        summary_color  = "#92400E"
+        summary_bg     = "#1B474F"
+        summary_border = "#F2D45C"
+        summary_color  = "#F2D45C"
     else:
         summary_icon   = "🚨"
         summary_text   = "Significant gaps — core requirements not well covered by this resume."
-        summary_bg     = "#FEF2F2"
-        summary_border = "#EF4444"
-        summary_color  = "#991B1B"
+        summary_bg     = "#1B474F"
+        summary_border = "#FF8A73"
+        summary_color  = "#FF8A73"
 
     st.markdown(
         f"""
@@ -1141,7 +1095,7 @@ def render_dashboard_tab(result: dict, threshold: float):
                 <div class="{verdict_cls}" style="margin-bottom:10px;font-size:1.4rem;">
                     {verdict_text}
                 </div>
-                <div style="color:#475569;font-size:0.9rem;line-height:1.65;">
+                <div style="color:#B9D5D0;font-size:0.9rem;line-height:1.65;">
                     {verdict_desc}
                 </div>
             </div>
@@ -1212,7 +1166,7 @@ def render_gaps_tab(result: dict):
             pill_cls = "pill-matched" if cutoff == matched_cutoff else "pill-missing"
             rows += (
                 f"<tr><td><span class='skill-pill {pill_cls}'>{skill}</span></td>"
-                f"<td style='text-align:center;font-weight:600;color:#475569;'>{count}</td>"
+                f"<td style='text-align:center;font-weight:600;color:#B9D5D0;'>{count}</td>"
                 f"<td style='text-align:center;'>{star}</td></tr>"
             )
         return f"""
@@ -1255,7 +1209,7 @@ def render_gaps_tab(result: dict):
     with col_right:
         st.markdown(
             '<div style="background:var(--bg-secondary);border-radius:var(--card-radius);'
-            'padding:24px 28px;border:1px solid rgba(108,92,231,0.07);">',
+            'padding:24px 28px;border:1px solid rgba(127,209,174,0.07);">',
             unsafe_allow_html=True,
         )
 
@@ -1287,7 +1241,7 @@ def render_gaps_tab(result: dict):
 
         with rp_resume:
             highlighted_resume = highlight_text(
-                resume_text_clean, overlap["matched"], color="#B8F2D8"
+                resume_text_clean, overlap["matched"],                 color="#7FD1AE"
             )
             st.markdown(
                 f'<div class="resume-text-box">{highlighted_resume}</div>',
@@ -1299,7 +1253,7 @@ def render_gaps_tab(result: dict):
                 st.success("No changes needed — your resume covers all JD keywords!")
             else:
                 st.markdown(
-                    '<div style="font-size:0.78rem;color:#475569;margin-bottom:12px;">'
+                    '<div style="font-size:0.78rem;color:#B9D5D0;margin-bottom:12px;">'
                     'Skills present in the JD but missing from your resume. '
                     'Add these where you have genuine experience.</div>',
                     unsafe_allow_html=True,
@@ -1371,8 +1325,8 @@ def render_bias_section(result: dict, bias_threshold: float, nlp, st_model, phra
     st.markdown('<div class="section-header">🔬 Bias Smoke-Test</div>', unsafe_allow_html=True)
     st.markdown(
         """
-        <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;
-                    padding:14px 18px;font-size:0.85rem;color:#475569;margin-bottom:16px;">
+        <div style="background:#1B474F;border:1px solid #2A5A62;border-radius:10px;
+                    padding:14px 18px;font-size:0.85rem;color:#B9D5D0;margin-bottom:16px;">
         <b>⚠️ Caveat:</b> This is a <em>lightweight fairness smoke-test</em>, not a formal 
         algorithmic bias audit. It generates controlled resume variants by swapping 
         identity-adjacent signals (names, pronouns, university prestige, employment gaps) 
